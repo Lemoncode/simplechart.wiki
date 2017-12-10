@@ -2,7 +2,7 @@
 
 A simple online application to create charts.
 
-![simple mock](wiki/simple.png)
+![simple mock](./pic/simple.png)
 
 This application would allow any user to enter their data, choose a chart to display and get results.
 
@@ -56,7 +56,7 @@ Build separate modules:
   - **Inline Editor**: Grid like editor, this inline editor we will show side by side with the viewer (that's why we have separated it into a library).
   - **Pluggable charts**: Any third party developer can create their own repo and define a chart (following the metadata and instructions guide), then he can submit it to the simplechart organization for evaluation (integration will be manual, core app will evaluate it and release a new version of the core including that chart, later on we can think about a more elaborated method).
 
-![simple mock](wiki/arch.png)
+![simple mock](./pic/arch.png)
 
 
 # Spikes
