@@ -61,3 +61,14 @@ Build separate modules:
 
 # Spikes
 
+We need to get started with a real low barrier (providing short but solid steps), spikes proposal:
+
+- Agree on chart library and version: D3js? Version 4? 
+- Charting and Metadata definition (manifest):
+  - Create a simple bar chart on a separate dummy application, check what data is needed, which kind of inputs.
+  - Create simple pie chart on a separate dummy application, check what data is needed which kind of inputs.
+  - Create a simple map chart on a separate dummy application, check what data is needed which kind of inputs.  
+- Inline edition:
+  - Choose the right library for this edition, React-Virtualzied? What other options do we have? 
+  - Start by creating a simple grid with fixed entries where a given user can enter data.
+  - Provide ideas about what could be do to provide something generic.
