@@ -72,3 +72,5 @@ We need to get started with a real low barrier (providing short but solid steps)
   - Choose the right library for this edition, React-Virtualzied? What other options do we have? 
   - Start by creating a simple grid with fixed entries where a given user can enter data.
   - Provide ideas about what could be do to provide something generic.
+
+The idea once we have this simple spikes is to start discussing about the data structures that we would need to work on the project, and check if the initial architecture proposal makes sense.
