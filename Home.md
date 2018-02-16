@@ -4,3 +4,5 @@ The idea of this project is to provide a simple portal to visualize existing map
 
 # Sitemap
 
+![Sitemap basic](pic/sitemap.png)
+
