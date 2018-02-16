@@ -6,3 +6,34 @@ The idea of this project is to provide a simple portal to visualize existing map
 
 ![Sitemap basic](pic/sitemap.png)
 
+# MVP
+
+## User stories
+
+General
+
+- As a user I want to choose the option of browsing a chart.
+- As a user I want to see a list of charts available (this 
+will include title of the chart, short description, original source).
+- As a user I wan to browse a given map chart (e.g. elections spain
+2016), I will see the map, plus info about the chart.
+
+## Basic screens
+
+### Home / Search
+
+![Sitemap basic](pic/home.png)
+
+### Browse Chart
+
+![Sitemap basic](pic/browsechart.png)
+
+## POCS
+
+- Spain map chart by regions + elections results
+- Spain map chart by provinces + electins results
+- Spain map chart by regions + average annual rainfall
+- (...)
+
+
+
