@@ -39,7 +39,12 @@ will include title of the chart, short description, original source).
 
 Interesting links:
 
+d3 geo data basics
+
+https://www.toptal.com/javascript/a-map-to-perfection-using-d3-js-to-make-beautiful-web-maps
+
 Very basic world map
+
 http://bl.ocks.org/almccon/fe445f1d6b177fd0946800a48aa59c71
 
 World map using d3js V4 (interaction):
