@@ -35,5 +35,14 @@ will include title of the chart, short description, original source).
 - Spain map chart by regions + average annual rainfall
 - (...)
 
+# Knowledge base
+
+Interesting links:
+
+Very basic world map
+http://bl.ocks.org/almccon/fe445f1d6b177fd0946800a48aa59c71
+
+World map using d3js V4 (interaction):
+http://bl.ocks.org/micahstubbs/8e15870eb432a21f0bc4d3d527b2d14f
 
 
