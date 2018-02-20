@@ -57,4 +57,11 @@ http://bl.ocks.org/micahstubbs/8e15870eb432a21f0bc4d3d527b2d14f
 Top json Spain
 https://github.com/deldersveld/topojson/tree/master/countries/spain
 
+Composite projections
+Sometimes territories of a country are far from the mainland i.e. Canary Island from Spain. This library helps to solve this problem.
+https://github.com/rveciana/d3-composite-projections
+
+Example of composite projection showing election results and tooltip
+http://bl.ocks.org/rveciana/472b7749352554ca4b68
+
 
