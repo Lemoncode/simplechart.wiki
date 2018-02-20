@@ -54,8 +54,14 @@ http://bl.ocks.org/rveciana/a2a1c21ca1c71cd3ec116cc911e5fce9
 World map using d3js V4 (interaction):
 http://bl.ocks.org/micahstubbs/8e15870eb432a21f0bc4d3d527b2d14f
 
-Top json Spain
+Topo json Spain
+
 https://github.com/deldersveld/topojson/tree/master/countries/spain
+
+Topo json Europe (Eurostat)
+
+https://github.com/eurostat/Nuts2json
+
 
 Composite projections
 Sometimes territories of a country are far from the mainland i.e. Canary Island from Spain. This library helps to solve this problem.
