@@ -41,6 +41,8 @@ Interesting links:
 
 d3 geo data basics
 
+http://d3indepth.com/geographic/
+
 https://www.toptal.com/javascript/a-map-to-perfection-using-d3-js-to-make-beautiful-web-maps
 
 Very basic world map
