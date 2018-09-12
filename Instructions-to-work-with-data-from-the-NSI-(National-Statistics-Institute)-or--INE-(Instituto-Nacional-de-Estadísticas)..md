@@ -11,4 +11,27 @@ This server contains:
 
 ## Suppose we want to take active population by provinces.
 
-We must go to the _Labour Market_ section and we display Economic activity, employment and unemployment. Click on plus icon and then on  _Economically Active Population Survey_ Detailed information icon ![](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176909&menu=ultiDatos&idp=1254735976597) .
+- We must go to the **_Labour Market_** section and we display Economic activity, employment and unemployment. Click on plus icon and then on  **_Economically Active Population Survey_** Detailed information icon (Upload Image here).
+
+- This will take us to the source of the statistics. We should go to the menu on the left and click on **_Results_**.
+
+Upload Image Here.....
+
+- We display **_Provincial results_**, and choose what interest us, for example **_Active population_**.
+
+- It gives us again the chance to choose how we want to do the 'drill down', if it is by age, by group, by economic sector, etc ... It’s up to you. As you can see, a lot of maps of the active population can be drawn since it is classified by different parameters.
+
+- If we select filters, for example by age range, we are going to be redirected to the table which is going to serve us the data. Ex: We can get an active population map for people who is 55 years old by provinces in current year. 
+
+Upload image here .....
+
+- We throw the query and we get the following data:
+Upload image here ....
+
+- From the menu on the top right, these data can be downloaded in different formats, but obviously we will have to 'massage' them and adapt their format to consume it from our project.
+
+- It would be necessary to add a field with province id, or simply replace the province name with the id that defines the standard (NATCODE).
+
+- As a side project, an interface could be done (or script) which can do the mapping to a JSON for example with the NATCODE already mapped.
+
+- Also, for those who want to get a little deeper, the INE has a web API to do all these queries.
