@@ -11,7 +11,7 @@ This server contains:
 
 ## Suppose we want to take active population by provinces.
 
-- We must go to the **_Labour Market_** section and we display Economic activity, employment and unemployment. Click on plus icon and then on  **_Economically Active Population Survey_** Detailed information icon (Upload Image here).
+- We must go to the **_Labour Market_** section and we display Economic activity, employment and unemployment. Click on plus icon and then on  **_Economically Active Population Survey_** Detailed information icon ![]( https://github.com/dailymp/simplechart/blob/master/0.gif).
 
 - This will take us to the source of the statistics. We should go to the menu on the left and click on **_Results_**.
 
