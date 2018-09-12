@@ -15,7 +15,7 @@ This server contains:
 
 - This will take us to the source of the statistics. We should go to the menu on the left and click on **_Results_**.
 
-Upload Image Here.....
+![](https://github.com/dailymp/simplechart/blob/master/1.png)
 
 - We display **_Provincial results_**, and choose what interest us, for example **_Active population_**.
 
@@ -23,10 +23,11 @@ Upload Image Here.....
 
 - If we select filters, for example by age range, we are going to be redirected to the table which is going to serve us the data. Ex: We can get an active population map for people who is 55 years old by provinces in current year. 
 
-Upload image here .....
+![](https://github.com/dailymp/simplechart/blob/master/2.png)
 
 - We throw the query and we get the following data:
-Upload image here ....
+
+![](https://github.com/dailymp/simplechart/blob/master/3.png)
 
 - From the menu on the top right, these data can be downloaded in different formats, but obviously we will have to 'massage' them and adapt their format to consume it from our project.
 
